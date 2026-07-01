@@ -1,0 +1,5 @@
+/target/
+/deploy/
+*.sqlite3
+*.sqlite3-*
+.env
